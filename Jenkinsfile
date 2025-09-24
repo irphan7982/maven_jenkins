@@ -9,7 +9,8 @@ pipeline {
     stages {
         stage('Checkout') {
             steps {
-                git 'https://github.com/your-username/my-java-app.git'
+                git 'https://github.com/irphan7982/maven_jenkins.git'
+
             }
         }
 
