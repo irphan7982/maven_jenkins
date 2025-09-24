@@ -9,8 +9,7 @@ pipeline {
     stages {
         stage('Checkout') {
             steps {
-                git 'https://github.com/irphan7982/maven_jenkins.git'
-
+                git credentialsId: 'github', url: 'https://github.com/irphan7982/maven_jenkins.git'
             }
         }
 
